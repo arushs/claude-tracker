@@ -1,0 +1,34 @@
+# Runtime data
+.claude/tracker.db
+.claude/interventions/*-response.md
+.claude/items/*-input.md
+.claude/items/*-output.md
+
+# Keep directories
+!.claude/interventions/.gitkeep
+!.claude/items/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env
+.venv
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
